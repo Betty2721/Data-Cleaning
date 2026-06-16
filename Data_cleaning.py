@@ -55,12 +55,6 @@ print("--- Step 6: Filled Missing Scholarships (Using 0) ---")
 print(university[["student_id", "scholarship"]], "\n")
 
 
-# Final Check: Print the whole cleaned DataFrame
-
-print("   FINAL CLEANED UNIVERSITY DATA    ")
-print(university)
-
-
 # Data Analysis
 
 # 7. Count students by department
