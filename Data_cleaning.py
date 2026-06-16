@@ -60,3 +60,37 @@ print(university[["student_id", "scholarship"]], "\n")
 print("   FINAL CLEANED UNIVERSITY DATA    ")
 print(university)
 
+
+# Data Analysis
+
+# 7. Count students by department
+
+dept_counts = university["department"].value_counts()
+print("7. Student counts by department:")
+print(dept_counts, "\n")
+
+# 8. Count scholarship recipients 
+
+scholarship_recipients = (university["scholarship"] > 0).sum()
+print(f"8. Number of scholarship recipients: {scholarship_recipients}\n")
+
+# 9. Find the highest GPA
+
+highest_gpa = university["gpa"].max()
+print(f"9. Highest GPA: {highest_gpa}\n")
+
+# 10. Find the lowest GPA
+
+lowest_gpa = university["gpa"].min()
+print(f"10. Lowest GPA: {lowest_gpa}\n")
+
+# 11. Calculate average GPA
+
+average_gpa = university["gpa"].mean()
+print(f"11. Average GPA: {average_gpa:.2f}\n")
+
+# 12. Calculate total scholarship amount
+
+total_scholarship = university["scholarship"].sum()
+print(f"12. Total scholarship amount: {total_scholarship:,}")
+
